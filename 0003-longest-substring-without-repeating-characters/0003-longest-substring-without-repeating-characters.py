@@ -8,7 +8,7 @@ class Solution:
             if s[r] in last and last[s[r]]>=l:
                 l = last[s[r]] + 1
             last[s[r]] = r
+            maxlen = max(maxlen, r-l+1)
             r+=1
-            maxlen = max(maxlen, r-l)
         return maxlen
 
