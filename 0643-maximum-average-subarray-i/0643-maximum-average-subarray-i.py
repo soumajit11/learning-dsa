@@ -6,6 +6,3 @@ class Solution:
             total += nums[i] - nums[i-k]
             hi = max(hi, total/k)
         return hi
-        
-
-        
